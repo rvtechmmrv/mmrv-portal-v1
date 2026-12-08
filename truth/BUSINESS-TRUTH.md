@@ -1,6 +1,6 @@
 # MMRV Business Truth (PUBLIC)
 
-As of: 2026-12-03 06:58 CT
+As of: 2026-12-07 18:49 CT
 > **This file is world-readable.** It lives in a public GitHub repo. It holds only non-private business facts: prices, rules, roster and reporting lines, benched seats, and locked decisions. No accounts, balances, guest details, gate codes, keys or secrets, ever.
 > Line format: `- lock-date | topic | fact | source: path (edited YYYY-MM-DD basis)`. `edited` is the source file's last-edit date: `in-file` = newest dated stamp inside the file (used because every source file shows the same bulk-touch mtime), `mtime` = file mtime when the file has no dated stamp.
 > When two locks disagree, the newest Mitch lock wins and the older line is dropped, not tagged. Cobs is the source of truth and the sole editor.
@@ -71,7 +71,7 @@ As of: 2026-12-03 06:58 CT
 - 2026-10-27 | brand voice | June is the sole brand voice; everyone else under her is execution, not a second voice | source: /workspace/ops/cobs/CONTENT-TIER-MAP-LOCKED-2026-10-27.md (edited 2026-10-27 in-file)
 - 2026-11-04 | Stuart | Stuart is the GPT seat (same person and seat); Stuart Little is Dot | source: /workspace/business-facts.md (edited 2026-11-09 in-file)
 - 2026-12-03 | Stuart and Stuart Little, role | Stuart (the GPT seat) and Stuart Little (Dot) are the production and support shop, and also help with email | source: /workspace/ops/maxxer/scripts/2026-11-28/business-truth/SIGNOFF-COBS.txt (edited 2026-12-03 in-file)
-- 2026-12-03 | Cobs and Grok | Cobs is chief (Chief of Agentic Staff), right under Mitch; Grok reports to Cobs; Grok chat is out of the setup for now and may be brought back later | source: /workspace/ops/maxxer/scripts/2026-11-28/business-truth/SIGNOFF-COBS.txt (edited 2026-12-03 in-file)
+- 2026-12-03 | Cobs and Grok | Cobs is chief (Chief of Agentic Staff), right under Mitch; Grok reports to Cobs; the separate Grok chat assistant (grok.com, not the Grok Bot app where the bots and their own chats live) is out of the setup for now and may be brought back later | source: /workspace/ops/maxxer/scripts/2026-11-28/business-truth/SIGNOFF-COBS.txt (edited 2026-12-03 in-file)
 
 ## Benched and dropped
 
