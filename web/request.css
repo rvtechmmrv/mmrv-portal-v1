@@ -1,0 +1,360 @@
+.guest-dialog:has(.rq-form) {
+  width: min(96%, 620px);
+  max-height: 94dvh;
+  scroll-padding: 132px 0 120px;
+  overscroll-behavior: contain;
+}
+.guest-dialog:has(.rq-form) .dialog-body {
+  --rq-pad: clamp(15px, 4vw, 24px);
+  padding: 0 var(--rq-pad);
+  gap: 10px;
+}
+.guest-dialog:has(.rq-form) .dialog-title {
+  position: sticky;
+  height: 62px;
+  top: 0;
+  background: white;
+  z-index: 3;
+  border-bottom: none;
+  padding: 0;
+}
+.guest-dialog .rq-form fieldset {
+  gap: 12px;
+}
+.rq-form .rig-name {
+  margin: 0 0 1px;
+  overflow-wrap: anywhere;
+}
+.rq-tabs {
+  position: sticky;
+  top: 61px;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 3px;
+  padding: 4px;
+  z-index: 2;
+  background: #eef2f5;
+  border-radius: 13px;
+  box-shadow:
+    0 -7px 0 4px white,
+    0 0 0 7px white;
+}
+.rq-tabs button {
+  min-height: 46px;
+  padding: 7px 8px;
+  font-size: 13px;
+  line-height: 1.22;
+  font-weight: 650;
+  color: #405260;
+  border-radius: 10px;
+  text-wrap: balance;
+}
+.rq-tabs button[aria-selected='true'] {
+  background: #1e2429;
+  color: white;
+}
+.rq-tabs button[aria-selected='true'] svg {
+  color: #b2e45d;
+}
+.rq-choices:not([hidden]),
+.rq-summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 11px;
+}
+.rq-group,
+.rq-repairs,
+.guest .rq-option {
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #dce4ea;
+  padding: 15px;
+  min-width: 0;
+}
+.rq-group h3,
+.rq-repairs h3 {
+  align-items: start;
+  gap: 10px;
+  font-size: 15px;
+}
+.rq-group p,
+.rq-labor p,
+.rq-description {
+  color: #516471;
+  line-height: 1.45;
+  font-size: 13px;
+}
+.rq-group p {
+  margin: 6px 4px 8px 30px;
+}
+.rq-icon {
+  color: #0b7cab;
+}
+.guest .rq-option {
+  display: flex;
+  width: 100%;
+  align-items: flex-start;
+  gap: 10px;
+  text-align: left;
+  text-wrap: pretty;
+}
+.rq-option .rq-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 20px;
+  height: 20px;
+  flex: none;
+  border: 1.4px solid #9cabb5;
+  border-radius: 6px;
+  background: white;
+}
+.rq-box svg {
+  stroke-width: 3;
+}
+.rq-text {
+  min-width: 0;
+  flex: 1;
+  display: block;
+}
+.rq-text strong {
+  display: block;
+  font-size: 14.5px;
+  line-height: 1.35;
+  letter-spacing: -0.014em;
+}
+.rq-description {
+  display: block;
+  margin-top: 5px;
+}
+.rq-map,
+.rq-prices {
+  font-size: 12px;
+  color: #536575;
+  line-height: 1.3;
+}
+.rq-rate-row {
+  display: flex;
+  gap: 7px 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 8px;
+}
+.rq-prices {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 8px;
+}
+.rq-prices b {
+  font-weight: 680;
+  color: #1e2429;
+  font-size: 13px;
+}
+.rq-prices b.rq-member {
+  color: #395d04;
+  background: #e9f6d6;
+  border-radius: 5px;
+  padding: 3px 6px;
+}
+.guest .rq-group .rq-option {
+  border: 1px solid transparent;
+  border-top-color: #e3e9ed;
+  border-radius: 0;
+  align-items: center;
+  padding: 11px 7px;
+}
+.rq-group .rq-text strong {
+  font-weight: 600;
+  font-size: 13px;
+}
+.rq-group .rq-rate-row {
+  margin-top: 4px;
+}
+.rq-group .rq-box {
+  margin-right: -4px;
+}
+.guest .rq-option[aria-pressed='true'],
+.guest .rq-chips button[aria-pressed='true'] {
+  border-color: #26a9e0;
+  background: #f1faff;
+  color: #075a7d;
+  border-radius: 11px;
+}
+.rq-option[aria-pressed='true'] .rq-box {
+  border-color: #9aca3c;
+  background: #9aca3c;
+  color: #1e2429;
+}
+.rq-repairs {
+  padding: 5px 0 12px;
+  border: 0;
+}
+.rq-chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.rq-chips button {
+  display: inline-flex;
+  max-width: 100%;
+  gap: 6px;
+  background: white;
+  color: #2d424e;
+  font-weight: 570;
+  line-height: 1.35;
+  font-size: 13px;
+  padding: 10px;
+  border: 1px solid #cbd6df;
+  border-radius: 11px;
+  overflow-wrap: anywhere;
+}
+.rq-repairs .rq-chips {
+  margin-top: 12px;
+}
+.rq-labor {
+  background: #f0f6f9;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px 10px;
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+.rq-labor p {
+  width: 100%;
+  font-size: 12px;
+}
+.rq-summary {
+  scroll-margin-top: 24px;
+}
+.rq-summary h3 {
+  margin-top: 7px;
+}
+.rq-summary .rq-chips button {
+  padding: 8px 10px;
+  font-size: 12px;
+}
+.rq-actions {
+  position: sticky;
+  bottom: 0;
+  padding: 10px 0 16px;
+  background: white;
+  border-top: 1px solid #e0e5e9;
+  z-index: 1;
+}
+.rq-actions > div {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+}
+.rq-form .rq-actions p {
+  line-height: 1.35;
+  font-size: 12px;
+  margin-bottom: 9px;
+}
+.rq-actions .rq-jump {
+  font-weight: 620;
+  font-size: 13px;
+  min-height: 43px;
+}
+.rq-jump svg {
+  color: #097ca7;
+}
+.rq-form .rq-actions .btn {
+  background: #9aca3c;
+  color: #1e2429;
+  border-color: #9aca3c;
+  font-weight: 700;
+  box-shadow: none;
+}
+.rq-preview {
+  display: grid;
+  gap: 4px;
+}
+@media (hover: hover) {
+  .rq-form button.rq-option:hover,
+  .rq-chips button:hover {
+    border-color: #3baee0;
+  }
+  .rq-form .rq-actions .btn:hover {
+    background: #b3dd62;
+  }
+}
+@media (max-width: 550px) {
+  .guest-dialog:has(.rq-form) {
+    max-height: 97dvh;
+  }
+  .rq-group,
+  .guest .rq-option {
+    padding: 12px;
+  }
+  .rq-tabs button {
+    font-size: 12px;
+  }
+  .rq-form .rig-name {
+    font-size: 12.5px;
+  }
+  .rq-form .rq-group h3 {
+    font-size: 14px;
+  }
+  .rq-description,
+  .rq-group p {
+    font-size: 12.5px;
+  }
+  .rq-map {
+    width: 100%;
+  }
+  .rq-icon {
+    display: none;
+  }
+  .rq-group p {
+    margin-left: 0;
+  }
+  .rq-group .rq-rate-row {
+    gap: 3px 6px;
+  }
+  .rq-option .rq-text strong {
+    font-size: 14px;
+  }
+  .rq-group .rq-option .rq-text strong {
+    font-size: 13px;
+  }
+  .rq-actions > div {
+    gap: 8px;
+  }
+  .rq-actions .rq-jump {
+    font-size: 12px;
+    gap: 3px;
+  }
+}
+@media (max-width: 380px) {
+  .rq-tabs button {
+    font-size: 11.5px;
+  }
+  .rq-tabs button svg {
+    display: none;
+  }
+  .rq-form .rq-actions .btn {
+    font-size: 12px;
+    padding-inline: 5px;
+  }
+  .rq-prices .rq-member {
+    font-size: 12px;
+  }
+}
+
+@media (max-height: 485px) {
+  .guest-dialog:has(.rq-form) {
+    scroll-padding-block: 12px;
+  }
+  .guest-dialog:has(.rq-form) .dialog-title,
+  .rq-tabs,
+  .rq-actions {
+    position: static;
+  }
+}

@@ -1,0 +1,131 @@
+.review-tag {
+  font-size: 12px;
+  font-weight: 650;
+  color: #08658d;
+  background: #e9f7fd;
+  border-radius: 20px;
+  padding: 5px 11px;
+}
+.guest .hero h1 {
+  font-size: clamp(55px, 6.25vw, 81px);
+}
+.review-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.review-menu .between {
+  margin-bottom: 5px;
+  flex-wrap: wrap;
+}
+.review-menu .price-choice {
+  display: flex;
+  gap: 3px;
+  border-radius: 10px;
+  background: #f0f4f6;
+  padding: 4px;
+}
+.guest .price-choice button {
+  border-radius: 7px;
+  padding: 6px 13px;
+  font-size: 13px;
+  color: #4a606a;
+  font-weight: 590;
+}
+.guest .price-choice [aria-pressed='true'] {
+  background: var(--slate);
+  color: #fff;
+}
+.guest .review-menu > button {
+  flex: 1;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 13px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: white;
+  padding: 16px;
+}
+.guest .review-menu > button:hover {
+  background: #fafcfd;
+  border-color: var(--sky);
+}
+.review-menu > button > svg:first-child {
+  width: 43px;
+  height: 43px;
+  color: #0074a1;
+  background: #e1f6ff;
+  border-radius: 11px;
+  padding: 10px;
+}
+.review-menu > button:nth-child(3) > svg:first-child {
+  color: #49661a;
+  background: #edf7da;
+}
+.review-menu > button > svg:last-child {
+  margin-left: auto;
+  color: var(--muted);
+  width: 17px;
+}
+.guest .review-menu p,
+.preview-progress p {
+  font-size: 14px;
+  margin-top: 4px;
+}
+.guest .review-menu small {
+  font-size: 12.5px;
+}
+.preview-progress {
+  margin-top: 24px;
+}
+@media (max-width: 850px) {
+  .guest .hero h1 {
+    font-size: 44px;
+  }
+  .guest .hero-copy p {
+    font-size: 14px;
+  }
+}
+@media (max-width: 620px) {
+  .guest .review-tag {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+  .guest .hero h1 {
+    font-size: clamp(41px, 12vw, 55px);
+  }
+  .guest .review-menu > button {
+    padding: 13px 10px;
+    gap: 9px;
+  }
+  .review-menu .price-choice {
+    width: 100%;
+  }
+  .price-choice button {
+    flex: 1;
+  }
+  .guest .review-menu h3 {
+    font-size: 14px;
+  }
+  .guest .review-menu p,
+  .guest .review-menu small {
+    font-size: 12px;
+  }
+  .guest .review-menu > button > svg:first-child {
+    width: 35px;
+    height: 35px;
+    padding: 7px;
+    border-radius: 9px;
+  }
+  .preview-progress {
+    margin-top: 16px;
+  }
+}
+@media (max-width: 368px) {
+  .review-menu > button > svg:last-child {
+    display: none;
+  }
+  .guest .price-choice button {
+    padding-inline: 6px;
+  }
+}

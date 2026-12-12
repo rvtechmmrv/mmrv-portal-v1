@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.dev.vars*
+.env*
+.cf/
+.wrangler/
+.local/
+playwright-report/
+test-results/
+.cloudflare/
